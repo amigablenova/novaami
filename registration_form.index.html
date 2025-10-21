@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+ <html>
+ <head>
+     <title>Student Registration Form</title>
+ </head>
+ <body>
+     <h1>Student Registration Form</h1>
+     <form action="#" method="post">
+         <fieldset>
+
+             <legend>Personal Information</legend>
+             <label for="firstName">First Name:</label>
+             <input type="text" id="firstName" name="firstName" required><br><br>
+             
+             <label for="lastName">Last Name:</label>
+             <input type="text" id="lastName" name="lastName" required><br><br>
+             
+             <label>Gender:</label>
+             <input type="radio" id="genderMale" name="gender" value="male">
+             <label for="genderMale">Male</label>s
+             <input type="radio" id="genderFemale" name="gender" value="female">
+             <label for="genderFemale">Female</label><br><br>
+             
+             <label for="email">Email:</label>
+             <input type="email" id="email" name="email" required><br><br>
+             
+             <label for="password">password:</label>
+             <input type="password" name="textfield3" value="">
+             
+             <label for="dob">Date of Birth:</label>
+             <input type="date" id="dob" name="dob"><br><br>
+
+             <label for="phone number">phone number:</label>
+             <input type="phone number" id="dob" value="">
+             
+             <label for="city">city:</label>
+             <select id="city" name="city">
+                 <option value="cebu city">cebu city</option>
+                 <option value="mandaue city">mandaue city</option>
+                 <option value="lapu-lapu city">lapu-lapu city</option>
+                 <option value="cebu">cebu</option>
+                 <option value="carcar">carcar city</option>
+                 <!-- Add more countries as needed -->
+             </select><br><br>
+            </fieldset>
+         
+         <fieldset>
+             <legend>Academic Information</legend>
+             <label for="major">Major:</label>
+             <input type="text" id="major" name="major"><br><br>
+             
+             <label for="level">Current Level:</label>
+             <select id="level" name="level">
+                 <option value="freshman">Freshman</option>
+                 <option value="2nd year">2nd year</option>
+                 <option value="3rd year">3rd year</option>
+                 <option value="4th year">4th year</option>
+             </select><br><br>
+             
+             <label for="course">Course:</label><br>
+             <input type="checkbox" id="course1" name="courses" value="BIT">
+             <label for="course1">BIT/BSIT</label><br>
+             <input type="checkbox" id="course2" name="courses" value="BEED">
+             <label for="course2">BEED</label><br>
+             <input type="checkbox" id="course3" name="courses" value="BSHM">
+             <label for="course3">BSHM</label><br>
+             <input type="checkbox" id="course4" name="course" value="BSTM">
+             <label for="course4">BSTM</label><br>
+            
+             <label for="comments">Comments:</label><br>
+             <textarea id="comments" name="comments" rows="4" cols="50"></textarea><br><br>
+         </fieldset>
+         
+         <input type="submit" name="reset" value="Register">
+         <input type="submit" name="reset" value="reset">
+ </html>
+ <style>
+         body {
+             display:flex;
+             min-height: 100vh;
+             background: (45deg #2196F3);
+             background-size: 400% 400%;
+             background-color: #2196F3;
+         }
+
+         .container {
+             background-color:#2196F3(255, 255, 255, 0.9); /*semi- transparent white*/
+             padding: 40px;
+             border-radius: 12px;
+             box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+             width: 80%;
+             max-width: 600px;
+             transform: translateY(-50px);
+             animation: fadeIn 0.8s forwards cubic-bezier(0.15, 0.8, 0.35, 1);
+         }
+         h1 {
+            text-align:center;
+            color: #2c3e50;
+            margin-bottom: 20px;
+         }
+         fieldset {
+             margin-bottom: 25px;
+             padding: 20px;
+             border:none;
+             border-radius: 8px;
+             background-color: rgba(249, 249, 249, 0.8); /* Semi-transparent light gray */
+             box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+         }
+         legend {
+            font-weight: 600;
+            color: black;
+            padding: 8px 15px;
+            border-radius: 6px;
+            background-color: rgba(255, 255, 255, 0.9); /*semi-transparent white */
+            box-shadow:0 1px 3px (0, 0, 0, 0.1);
+            margin-bottom: 15px;
+            display:inline-block;
+
+         }
+         /*style the radio and checkbox labels for better apprearance */
+             label[for="genderfemale"],
+         label[for="genderfemale"]
+         label {
+             display: block;
+             margin-bottom: 8px;
+             color: #555;
+             display:inline-block;
+             margin-left:5px;
+             margin: right 15px;
+             color:#555
+         }
+     </style>
